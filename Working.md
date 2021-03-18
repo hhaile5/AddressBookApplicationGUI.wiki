@@ -15,4 +15,3 @@ Place screenshots of UPDATED (has removed an entry) ADDRESSBOOKENTRY database ta
 
 ### Work Instance 4: 
 > immediately followin D.3 do a find using input that should retrieve at least one entry. Now do a find using input that should retrieve no entries.
-Place screenshots of each find here.
