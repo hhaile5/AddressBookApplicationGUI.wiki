@@ -1,9 +1,10 @@
 ## State of System:
-> All modules function as intended. No errors. The purpose of this project is to create a GUI application that implements an AddressApplication of project 1. The GUI contains a scrollable area, display button, new button, remove button, and find button. 
-* Display button: Updates the entries and removes any JList selection. 
+> All modules function as intended. The purpose of this project is to create a GUI application that implements an AddressApplication of project 1. The GUI contains a scrollable area, display button, new button, remove button, and find button. 
+* Display button: Updates the entries and clears any JList selection. 
 * New button: Allows you to add a new entry. 
 * Remove button: Allows you to remove an entry. 
 * Find button: Allows you to find an entry by the last name.
+* Entries are read from a database and if an entry is added or removed the database is updated.
 
 
 ## List of Classes: 
