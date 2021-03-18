@@ -15,5 +15,4 @@ This application extends the previous project to create an address book with GUI
 
 
 ## Scrum Board: 
-![ZenHub](http://csweb01.csueastbay.edu/~sq7942/Group7_Project2/zenhub.png)
 ![ZenHub Done](http://csweb01.csueastbay.edu/~sq7942/Group7_Project2/zenhubDone.png)
