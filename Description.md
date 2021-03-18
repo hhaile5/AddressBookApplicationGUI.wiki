@@ -1,5 +1,5 @@
 ## State of System:
-> multiple modules in application working, issue with horizontal scrollbar does not properly scroll
+> Multiple modules in application working. The only issue we have is the horizontal scrollbar. Below is a screenshot of both the scrollbars. 
 
 
 ## List of Classes: 
