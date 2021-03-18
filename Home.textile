@@ -1,1 +1,2 @@
 Welcome to the AddressBookApplicationGUI wiki!
+State of System: application is up, all modules currently working.
