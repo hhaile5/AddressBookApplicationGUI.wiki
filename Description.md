@@ -1,5 +1,5 @@
 ## State of System:
-> All modules function as intended. The only issue is the horizontal scrollbar. Below is a screenshot of both the scrollbars. 
+> All modules function as intended. 
 
 
 ## List of Classes: 
