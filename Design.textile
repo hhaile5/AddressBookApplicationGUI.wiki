@@ -1,7 +1,0 @@
-## Interface Design: 
-> Show the mockups you created BEFORE you coded anything AND show the actual Interface in a screenshot. If there are any differences discuss why this is the case below the images
-
-In our initial design of the interface, we had designed our GUI in a way that each of the options 'display', 'remove' and 'add', would open a new Frame, with the corresponding task, we encountered some design issues that led us to change our initial design to the version we have right now. when we launch the app, we can see a scrollable list of all the selectable address book entries, the 'display' button, updates the list once an entry has been added/removed, the 'add' button opens a new Frame with text fields that allow users to enter each field associated with a single contact(ID, name, last name, ...), and the remove button simply removes a contact from the list, contacts that have been added/removed will become visible once the 'display' button is pressed.
-
-## Code Design: 
-> UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project
